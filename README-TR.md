@@ -13,7 +13,9 @@
   <br />
   <br />
 
-  <p>League of Legends’ın Elementler İmparatoriçesi Qiyana’ya adanmış etkileşimli bir hayran sitesi.</p>
+  <p>
+     League of Legends’ın Elementler İmparatoriçesi Qiyana’ya adanmış etkileşimli bir hayran sitesi.
+  </p>
 
 ![Next.js](https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
@@ -44,10 +46,10 @@ Bu proje, Qiyana’nın hikâyesini, kostüm çizimlerini ve seçilmiş müzikle
 
 ## <a id="features"></a> ✨ Özellikler
 
-- **Kostüm seçici.** Kostümler arasında geçiş yaparak ana ekrandaki çizimi değiştirin.
-- **Çizim galerisi.** 11 çizime göz atın, çizimleri büyütün ve tek tek indirin. Büyütülmüş çizimler arasında ok tuşlarıyla gezinin.
-- **Odak modu.** Çizime ve müziğe odaklanmak için menüyü ve giriş metnini gizleyin. Tarayıcınız destekliyorsa tam ekrana geçin.
-- **Müzik çalar.** Üç parça arasında geçiş yapın ve ses düzeyini ayarlayın. Müzik çalar ses ayarınızı hatırlar.
+- **Kostüm seçici**: Kostümler arasında geçiş yaparak ana ekrandaki çizimi değiştirin.
+- **Çizim galerisi**: 11 çizime göz atın, çizimleri büyütün ve tek tek indirin. Büyütülmüş çizimler arasında ok tuşlarıyla gezinin.
+- **Odak modu**: Çizime ve müziğe odaklanmak için menüyü ve giriş metnini gizleyin. Tarayıcınız destekliyorsa tam ekrana geçin.
+- **Müzik çalar**: Üç parça arasında geçiş yapın ve ses düzeyini ayarlayın. Müzik çalar ses ayarınızı hatırlar.
 
 ## <a id="tech"></a> 🛠️ Teknolojiler
 

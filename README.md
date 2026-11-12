@@ -13,7 +13,9 @@
   <br />
   <br />
 
-  <p>An interactive fan site dedicated to Qiyana, the Empress of the Elements from League of Legends.</p>
+  <p>
+     An interactive fan site dedicated to Qiyana, the Empress of the Elements from League of Legends.
+  </p>
 
 ![Next.js](https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
@@ -44,10 +46,10 @@ This project brings together Qiyana’s story, skin artwork, and a curated sound
 
 ## <a id="features"></a> ✨ Features
 
-- **Skin carousel.** Switch skins to change the artwork on the home screen.
-- **Artwork gallery.** Browse 11 illustrations, open them at a larger size, and download individual images. Use the arrow keys to move through the enlarged artwork.
-- **Focus mode.** Hide the navigation and hero text to enjoy the artwork and music, with fullscreen where supported.
-- **Music player.** Switch between three tracks and adjust the volume. The player remembers your volume setting.
+- **Skin carousel**: Switch skins to change the artwork on the home screen.
+- **Artwork gallery**: Browse 11 illustrations, open them at a larger size, and download individual images. Use the arrow keys to move through the enlarged artwork.
+- **Focus mode**: Hide the navigation and hero text to enjoy the artwork and music, with fullscreen where supported.
+- **Music player**: Switch between three tracks and adjust the volume. The player remembers your volume setting.
 
 ## <a id="tech"></a> 🛠️ Tech
 
