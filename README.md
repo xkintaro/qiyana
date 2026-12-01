@@ -9,7 +9,7 @@
   <br />
 
 <div align="center">
-  <img src="public/qiyana-profile.png" width="120" height="120" />
+  <img src="readme-assets/readme-logo.png" width="120" height="120" />
   <br />
   <br />
 
@@ -53,7 +53,11 @@ This project brings together Qiyana’s story, skin artwork, and a curated sound
 
 ## <a id="tech"></a> 🛠️ Tech
 
-`Next.js` · `React` · `TypeScript` · `CSS` · `Lucide React`
+- `Next.js`: app framework and page routing
+- `React`: component based interface
+- `TypeScript`: type safe code
+- `CSS`: custom styling and animations
+- `Lucide React`: icons
 
 ## <a id="setup"></a> 🚀 Setup
 
@@ -91,5 +95,5 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 #
 
 <p align="center">
-  <sub>❤️ Developed by "Mustafa TAŞAL" (kintaro)</sub>
+  <sub>❤️ Mustafa TAŞAL (kintaro)</sub>
 </p>

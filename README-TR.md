@@ -9,7 +9,7 @@
   <br />
 
 <div align="center">
-  <img src="public/qiyana-profile.png" width="120" height="120" />
+  <img src="readme-assets/readme-logo.png" width="120" height="120" />
   <br />
   <br />
 
@@ -53,7 +53,11 @@ Bu proje, Qiyana’nın hikâyesini, kostüm çizimlerini ve seçilmiş müzikle
 
 ## <a id="tech"></a> 🛠️ Teknolojiler
 
-`Next.js` · `React` · `TypeScript` · `CSS` · `Lucide React`
+- `Next.js`: uygulama çatısı ve sayfa yönlendirme
+- `React`: bileşen tabanlı arayüz
+- `TypeScript`: tür güvenli kod
+- `CSS`: özel stil ve animasyonlar
+- `Lucide React`: simgeler
 
 ## <a id="setup"></a> 🚀 Kurulum
 
@@ -91,5 +95,5 @@ Bu proje MIT Lisansı altında lisanslanmıştır. Detaylar için [LICENSE](LICE
 #
 
 <p align="center">
-  <sub>❤️ Developed by "Mustafa TAŞAL" (kintaro)</sub>
+  <sub>❤️ Mustafa TAŞAL (kintaro)</sub>
 </p>
